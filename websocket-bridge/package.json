@@ -1,0 +1,13 @@
+{
+  "name": "@claude-figma/websocket-bridge",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts"
+  },
+  "dependencies": {
+    "@claude-figma/shared": "workspace:*"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Claude Design Bridge",
+  "id": "claude-design-bridge",
+  "api": "1.0.0",
+  "main": "dist/code.js",
+  "ui": "dist/ui.html",
+  "editorType": ["figma", "figjam"],
+  "networkAccess": {
+    "allowedDomains": ["https://localhost"],
+    "reasoning": "Connect to local WebSocket bridge for AI-powered design creation via Claude",
+    "devAllowedDomains": ["*"]
+  },
+  "capabilities": [],
+  "permissions": [],
+  "enableProposedApi": false
+}

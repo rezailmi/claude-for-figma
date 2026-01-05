@@ -1,0 +1,17 @@
+{
+  "name": "claude-for-figma",
+  "private": true,
+  "workspaces": [
+    "shared",
+    "websocket-bridge",
+    "mcp-server",
+    "figma-plugin"
+  ],
+  "scripts": {
+    "dev": "bun run websocket-bridge/src/index.ts",
+    "dev:bridge": "cd websocket-bridge && bun run dev",
+    "dev:mcp": "cd mcp-server && bun run dev",
+    "build:plugin": "cd figma-plugin && bun run build",
+    "build:all": "bun run build:plugin"
+  }
+}

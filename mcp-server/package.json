@@ -1,0 +1,21 @@
+{
+  "name": "@claude-figma/mcp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "bin": {
+    "figma-mcp": "src/index.ts"
+  },
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.25.0",
+    "@claude-figma/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "bun-types": "latest"
+  }
+}
